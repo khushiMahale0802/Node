@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Add Task</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <style>
+    body { font-family: Arial, sans-serif; background:#f7f8fa; margin:0; padding:40px; text-align:center; }
+    .card { width: 420px; margin: 0 auto; background: #fff; border-radius:6px; box-shadow:0 2px 6px rgba(0,0,0,0.08); padding:24px; text-align:left; }
+    h1 { text-align:center; margin-bottom:18px; font-weight:600; }
+    label { display:block; margin:12px 0 6px; color:#333; font-size:14px; }
+    input[type="text"], input[type="datetime-local"] {
+      width:100%; padding:10px 12px; border:1px solid #e0e6ef; border-radius:6px; box-sizing:border-box;
+    }
+    .btn { display:inline-block; padding:8px 14px; border-radius:6px; border:0; cursor:pointer; margin-top:16px; }
+    .btn-green { background:#2e8b57; color:#fff; }
+    .link { display:block; margin-top:10px; text-align:center; color:#0066cc; text-decoration:none; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Add Task</h1>
+
+    <form id="taskForm" method="get" action="/task">
+      <label for="task">Task</label>
+      <input id="task" name="task" type="text" placeholder="Enter Task" required />
+
+      <label for="status">Status</label>
+      <input id="status" name="status" type="text" placeholder="Enter Status" />
+
+      <label for="deadline">Deadline</label>
+      <input id="deadline" name="deadline" type="date" />
+
+      <button class="btn btn-green" type="submit">Add Task</button>
+    </form>
+
+    <a class="link" href="todolist.html">View Todo List →</a>
+  </div>
+</body>
+</html>
